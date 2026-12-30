@@ -1,8 +1,0 @@
-Sample Users
-
-admin@example.com
-juan@example.com
-maria@example.com
-paolo@example.com
-
-Password: 123456

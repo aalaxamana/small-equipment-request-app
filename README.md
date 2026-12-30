@@ -6,6 +6,15 @@ Developed and submitted to VAA Philippines as part of the technical assessment f
 
 This application is a small equipment request site built using **Vercel** and **Supabase**, following the requirements outlined in the candidate assessment brief provided on December 28, 2026.
 
+**Registered Users**
+
+* admin@example.com
+* juan@example.com
+* maria@example.com
+* paolo@example.com
+
+**Password:** 123456
+
 
 ## Getting Started
 
