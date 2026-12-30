@@ -6,15 +6,55 @@ Developed and submitted to VAA Philippines as part of the technical assessment f
 
 This application is a small equipment request site built using **Vercel** and **Supabase**, following the requirements outlined in the candidate assessment brief provided on December 28, 2026.
 
-**Registered Users**
+**Live Site:** https://small-equipment-request-app.vercel.app/
 
-* admin@example.com
-* juan@example.com
-* maria@example.com
-* paolo@example.com
+## What It Does
+
+Employees can request company equipment, and the admin manages the requests.
+
+**Employee**
+
+* Sign up and log in
+* Create and cancel requests
+* View request status and equipment currently held
+
+**Admin**
+
+* View a summary of equipment, employees, and requests
+* Approve, reject, and mark requests as returned
+* Add, edit, and delete equipment
+* View and search employees and equipment
+
+## Built With
+
+* Next.js
+* Supabase (database and login)
+* Tailwind CSS and shadcn/ui
+* Vercel
+
+## Registered Users
+
+| Email | Role |
+|---|---|
+| admin@example.com | Admin |
+| juan@example.com | Employee |
+| maria@example.com | Employee |
+| paolo@example.com | Employee |
 
 **Password:** 123456
 
+## How to Run
+
+1. Install the packages: `npm install`
+2. Create a `.env.local` file:
+   ```
+   NEXT_PUBLIC_SUPABASE_URL=your_project_url
+   NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+   ```
+3. Set up the database: `npx supabase link`, then `npx supabase db push`
+4. Start the app: `npm run dev`
+
+A new database starts empty, so you need to add users and equipment first.
 
 ## Getting Started
 
